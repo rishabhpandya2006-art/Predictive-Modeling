@@ -1,0 +1,10 @@
+quantity,unit_price,discount,region,product_category,payment_method,month,actual_high_value_order,Logistic Regression_prediction,Logistic Regression_high_value_probability,Decision Tree_prediction,Decision Tree_high_value_probability,Random Forest_prediction,Random Forest_high_value_probability
+4,180.0,0.0,North,Groceries,Cash,2025-01,0,0,0.0307,0,0.0,0,0.03
+10,80.0,0.0,East,Groceries,Cash,2025-03,0,0,0.0043,0,0.0,0,0.03
+1,9579.875,0.1,South,Furniture,Credit Card,2025-03,1,1,0.9825,1,1.0,1,0.99
+5,499.0,0.0,South,Clothing,Upi,2025-02,1,0,0.2123,0,0.0,0,0.23
+1,999.0,0.05,West,Electronics,Debit Card,2025-02,0,1,0.5322,0,0.0,0,0.19
+8,199.0,0.0,East,Clothing,Cash,2025-03,0,0,0.0169,0,0.0,0,0.145
+1,1899.0,0.05,North,Furniture,Debit Card,2025-02,0,1,0.6699,1,1.0,1,0.515
+3,899.0,0.0,East,Clothing,Debit Card,2025-01,1,0,0.3023,0,0.0,0,0.24
+1,5999.0,0.12,West,Electronics,Upi,2025-02,1,1,0.9317,1,1.0,1,0.88
